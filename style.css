@@ -1,0 +1,207 @@
+
+    /* VARIABLES DE COLORES OFICIALES DE LA SAGRADA FAMILIA */
+    :root {
+      --color-primario: #50362a;   /* Marrón oscuro - Identidad */
+      --color-secundario: #77b5ce; /* Azul cielo - Vidriera */
+      --color-acento: #dc0526;     /* Carmesí intenso - Call to Action */
+      --color-fondo: #f2f2f2;      /* Gris muy claro - Estructura/Piedra */
+    }
+
+    body {
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      background-color: #ffffff;
+      color: #333333;
+    }
+
+    /* BARRA DE NAVEGACIÓN */
+    .navbar-custom {
+      background-color: var(--color-primario) !important;
+    }
+    .navbar-custom .nav-link {
+      color: #ffffff !important;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    .navbar-custom .nav-link:hover {
+      color: var(--color-secundario) !important;
+    }
+
+    /* HERO COMPONENT */
+    .hero-section {
+      background-color: rgba(119, 181, 206, 0.15); /* Azul cielo suavizado */
+      padding: 6rem 0 4rem 0;
+    }
+    .hero-title {
+      color: var(--color-primario);
+    }
+    .btn-conversion {
+      background-color: var(--color-acento) !important;
+      border-color: var(--color-acento) !important;
+      color: #ffffff !important;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+    .btn-conversion:hover {
+      background-color: #b0041e !important;
+      transform: scale(1.05);
+    }
+
+    /* EFECTOS HOVER MEJORADOS (CARRUSEL, IMÁGENES Y TARJETAS) */
+    .hover-efecto, .info-card, .box-donacion, .accordion-item, .carousel {
+      transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.3s ease;
+    }
+
+    /* Ajuste proporcional para la imagen destacada del Hero */
+    .hover-efecto img {
+      width: 100%;
+      height: 380px;
+      object-fit: cover;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .hover-efecto img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+    }
+
+    /* Hover general para Tarjetas Informativas inferiores */
+    .info-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 20px rgba(0,0,0,0.12) !important;
+      border-top-color: var(--color-primario) !important;
+    }
+
+    /* Hover interactivo para el contenedor del Carrusel */
+    #demo:hover {
+      transform: scale(1.01);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.15) !important;
+    }
+
+    /* Hover para la caja del Formulario de donación/tickets */
+    .box-donacion:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.15) !important;
+    }
+
+    /* Hover para los bloques del Acordeón */
+    .accordion-item:hover {
+      box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+    }
+
+    /* TRANSICIÓN MÁS RÁPIDA PARA EL CARRUSEL (0.4s en lugar de 0.6s) */
+    #demo .carousel-item {
+      transition: transform 0.4s ease-in-out !important;
+    }
+
+    /* SOLUCIÓN DE PROPORCIÓN Y CORTE DE IMÁGENES DEL CARRUSEL */
+    #demo .carousel-item img {
+      width: 100%;
+      height: 550px;
+      object-fit: cover;
+    }
+    #demo .carousel-caption {
+      background: rgba(80, 54, 42, 0.75); /* Fondo marrón translúcido para legibilidad WCAG */
+      border-radius: 8px;
+      padding: 1.5rem;
+    }
+
+    /* IMÁGENES DENTRO DEL ACORDEÓN */
+    .accordion-custom-body img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    /* ACORDEÓN */
+    .accordion-custom-btn {
+      background-color: var(--color-fondo) !important;
+      color: var(--color-primario) !important;
+      font-weight: bold;
+    }
+    .accordion-custom-btn:not(.collapsed) {
+      background-color: var(--color-secundario) !important;
+      color: #ffffff !important;
+    }
+    .accordion-custom-body {
+      background-color: var(--color-primario) !important;
+      color: #ffffff !important;
+    }
+
+    /* PANELES DE PESTAÑAS (TABS) */
+    .custom-pills .nav-link {
+      color: var(--color-primario);
+      font-weight: bold;
+    }
+    .custom-pills .nav-link.active {
+      background-color: var(--color-primario) !important;
+      color: #ffffff !important;
+    }
+    .info-card {
+      border-top: 4px solid var(--color-secundario);
+    }
+
+    /* CAJA DE DONACIONES Y ENTRADAS */
+    .box-donacion {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #e0e0e0;
+    }
+    .box-header-donacion {
+      background-color: var(--color-primario);
+    }
+    .btn-outline-custom {
+      border-color: var(--color-primario);
+      color: var(--color-primario);
+    }
+    .btn-outline-custom:hover, .btn-check:checked + .btn-outline-custom {
+      background-color: var(--color-primario) !important;
+      color: #ffffff !important;
+    }
+
+    /* PIE DE PÁGINA SIMPLIFICADO */
+    .site-footer {
+      background-color: var(--color-primario);
+      color: #ffffff;
+      padding: 40px 0 20px 0;
+      margin-top: 80px;
+    }
+    .site-footer h3 {
+      font-size: 16px;
+      color: var(--color-secundario);
+      margin-bottom: 15px;
+      letter-spacing: 1px;
+    }
+    .site-footer a {
+      color: #ffffff;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .site-footer a:hover {
+      color: var(--color-secundario);
+    }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      margin-top: 25px;
+      padding-top: 20px;
+      font-size: 13px;
+    }
+
+    /* BOTÓN SUBIR */
+    .scroll-to-top {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      width: 45px;
+      height: 45px;
+      background: var(--color-acento);
+      color: white;
+      text-align: center;
+      line-height: 45px;
+      border-radius: 50%;
+      z-index: 1000;
+      text-decoration: none;
+    }
+    .scroll-to-top:hover {
+      background: var(--color-primario);
+      color: white;
+    }
+ 

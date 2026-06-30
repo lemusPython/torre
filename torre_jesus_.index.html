@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+   <link rel="stylesheet" href="style.css">
+  <title>Torre de Jesús - Sagrada Familia</title>
+  <link rel="stylesheet" href="style-min.css">
+  <link rel="stylesheet" href="script.js">
+
+
+  <link class="img-fluid" rel="icon" type="image/x-icon" href="https://images.unsplash.com/photo-1656597787628-62741d181641?w=100">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+ 
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-sm navbar-dark fixed-top shadow px-3 navbar-custom">
+      <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center" href="#inicio">
+          <i class="fa-solid fa-gothic me-2 fs-3 text-info"></i>
+          Torre de Jesús
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+          id="navbarToggler" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-center" id="menu">
+          <ul class="navbar-nav gap-3 align-items-center">
+            <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#arquitectura">El Templo</a></li>
+            <li class="nav-item"><a class="nav-link" href="#seccion-imagenes">Imágenes</a></li>
+            <li class="nav-item"><a class="nav-link" href="#seccion-caracteristicas">Características</a></li>
+            <li class="nav-item"><a class="nav-link" href="#seccion-entradas">Tickets</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle text-white" href="#" data-bs-toggle="dropdown">Saber más</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Fachada del Nacimiento</a></li>
+                <li><a class="dropdown-item" href="#">Fachada de la Pasión</a></li>
+                <li><a class="dropdown-item" href="#">Cripta de Gaudí</a></li>
+                <li><a class="dropdown-item" href="#">Museo Interno</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="container-fluid hero-section" id="inicio">
+      <div class="container">
+        <div class="row align-items-center d-flex justify-content-center text-center py-4">
+          <div class="col-md-5 order-1 order-md-0">
+            <h1 class="hero-title fs-1 fw-bolder">La Torre de Jesucristo</h1>
+            <p class="lead text-muted">El punto más alto de la obra maestra de Antoni Gaudí</p>
+            <a href="#seccion-entradas" class="btn btn-lg btn-conversion shadow-sm">🎟️ Comprar Entradas</a>
+          </div>
+          <div class="col-md-7 order-0 order-md-1">
+            <div class="hover-efecto">
+              <img src="https://images.unsplash.com/photo-1656597787628-62741d181641?w=800&auto=format&fit=crop&q=80"
+                alt="Detalle superior exterior de la Torre de Jesús" class="img-fluid img-thumbnail shadow-sm rounded-3">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container my-5" id="seccion-imagenes">
+      <div id="demo" class="carousel slide rounded shadow overflow-hidden" data-bs-ride="carousel" data-bs-interval="2000">
+
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+          <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+          <button type="button" data-bs-target="#demo" data-bs-slide-to="3"></button>
+          <button type="button" data-bs-target="#demo" data-bs-slide-to="4"></button>
+          <button type="button" data-bs-target="#demo" data-bs-slide-to="5"></button>
+          <button type="button" data-bs-target="#demo" data-bs-slide-to="6"></button>
+          <button type="button" data-bs-target="#demo" data-bs-slide-to="7"></button>
+          <button type="button" data-bs-target="#demo" data-bs-slide-to="8"></button>
+          <button type="button" data-bs-target="#demo" data-bs-slide-to="9"></button>
+        </div>
+        
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="img/El Bosque de Columnas.jpg" alt="Interior con columnas en forma de bosque arbolado" class="d-block">
+            <div class="carousel-caption">
+              <h3>El Bosque de Columnas</h3>
+              <p>Estructuras hiperboloides inspiradas directamente por las leyes de la naturaleza.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/Sinfonía de Color.jpg" alt="Vidrieras polícromas filtrando luz natural de tarde" class="d-block">
+            <div class="carousel-caption">
+              <h3>Sinfonía de Color</h3>
+              <p>Las cristaleras filtran la luz natural para evocar una profunda espiritualidad.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/La gran aguja central.jpg" alt="Vista aérea de la Sagrada Familia dominando Barcelona" class="d-block">
+            <div class="carousel-caption">
+              <h3>Horizonte de Barcelona</h3>
+              <p>La gran aguja central alzándose sobre el cielo urbano de la capital catalana.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/las últimas horas de Jesucristo.jpg" alt="Detalles de la fachada de la pasión" class="d-block">
+            <div class="carousel-caption">
+              <h3>Fachada de la Pasión</h3>
+              <p>Diseño angular y dramático que representa las últimas horas de Jesucristo.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/la naturaleza y la creación.jpg" alt="Detalle escultural de la fachada del nacimiento" class="d-block">
+            <div class="carousel-caption">
+              <h3>Fachada del Nacimiento</h3>
+              <p>Exuberancia ornamental inspirada en la vida, la naturaleza y la creación.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/cubierta superior de la nave central.jpg" alt="Geometría en las bóvedas del techo de la nave" class="d-block">
+            <div class="carousel-caption">
+              <h3>Bóvedas Celestiales</h3>
+              <p>Geometría fractal pura en la cubierta superior de la nave central.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/Escaleras de Caracol.jpg" alt="Estructura de caracol de las escaleras interiores" class="d-block">
+            <div class="carousel-caption">
+              <h3>Escaleras de Caracol</h3>
+              <p>Ingeniería orgánica basada en los caparazones y conchas del mar mediterráneo.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/majestuosa cruz.jpg" alt="Maqueta de la linterna y cruz central" class="d-block">
+            <div class="carousel-caption">
+              <h3>La Gran Linterna</h3>
+              <p>La estructura hiperboloide central culminará con la majestuosa cruz.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/Las 18 torres proyectadas.jpg" alt="Las distintas agujas alzándose" class="d-block">
+            <div class="carousel-caption">
+              <h3>Agujas del Cielo</h3>
+              <p>Las 18 torres proyectadas por el arquitecto elevándose sobre la ciudad.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/hojas de hiedra grabadas a mano.jpg" alt="Detalle de relieves en las portadas de bronce" class="d-block">
+            <div class="carousel-caption">
+              <h3>Portales de Bronce</h3>
+              <p>Textos litúrgicos y hojas de hiedra grabadas a mano en los accesos principales.</p>
+            </div>
+          </div>
+        </div>
+        
+        <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+
+      <div class="container-fluid mt-3 px-0">
+        <h3 style="color: var(--color-primario); font-weight: bold;">Galería Dinámica del Templo</h3>
+        <p class="text-muted">El siguiente ejemplo muestra cómo crear un carrusel básico con indicadores y controles adaptados al diseño arquitectónico.</p>
+      </div>
+    </section>
+
+    <section class="container mb-5" style="max-width:1000px;" id="seccion-caracteristicas">
+      <div class="accordion shadow" id="accordionExample">
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button accordion-custom-btn" data-bs-toggle="collapse" data-bs-target="#c1">
+              <i class="fa-solid fa-ruler-vertical fa-fw me-2"></i> Dimensiones Estratégicas
+            </button>
+          </h2>
+          <div id="c1" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+            <div class="accordion-body accordion-custom-body">
+              <div class="row align-items-center">
+                <div class="col-md-7">
+                  <p>La cota métrica final de la torre central fue calculada meticulosamente por Antoni Gaudí para respetar la geografía de Barcelona:</p>
+                  <ul>
+                    <li><strong>Altura absoluta:</strong> Alcanza los 172,5 metros de elevación, convirtiéndose en el edificio religioso más alto de Europa.</li>
+                    <li><strong>El Límite Divino:</strong> Se diseñó intencionadamente para quedar justo un metro por debajo de la montaña de Montjuïc, ya que Gaudí afirmaba que la obra del hombre no debía superar nunca a la obra de Dios.</li>
+                    <li><strong>Remate Superior:</strong> Está coronada por una imponente cruz de cuatro brazos de 17 metros de altura revestida de cerámica esmaltada y cristal.</li>
+                  </ul>
+                </div>
+                <div class="col-md-5 hover-efecto">
+                  <img class="img-fluid rounded border border-light shadow-sm" src="img/pexels-ken-cheung-3355734-32868875.jpg" alt="Detalle de torres de la Sagrada Familia alzándose al cielo">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed accordion-custom-btn" data-bs-toggle="collapse" data-bs-target="#c2">
+              <i class="fa-solid fa-compass-drafting fa-fw me-2"></i> Arquitectura e Ingeniería Vanguardista
+            </button>
+          </h2>
+          <div id="c2" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+            <div class="accordion-body accordion-custom-body">
+              <div class="row align-items-center">
+                <div class="col-md-7 order-md-2">
+                  <p>Para levantar la aguja central se implementó una técnica de ingeniería pionera basada en los esquemas geométricos originales del templo:</p>
+                  <ul>
+                    <li><strong>Piedra Pretensada:</strong> La estructura se compone de paneles de piedra premontados que se tensan internamente mediante barras de acero, resistiendo esfuerzos de viento y sismos.</li>
+                    <li><strong>Formas Hiperboloides:</strong> El diseño sigue paraboloides hiperbólicos perfectos que permiten ascender verticalmente optimizando la carga del peso de forma natural.</li>
+                    <li><strong>El Núcleo Hueco:</strong> El interior alberga una escalera de caracol exenta y un ascensor con paredes de cristal, permitiendo que la luz se filtre hacia el crucero del templo.</li>
+                  </ul>
+                </div>
+                <div class="col-md-5 order-md-1 hover-efecto">
+                  <img class="img-fluid rounded border border-light shadow-sm" src="img/Sinfonía de Color.jpg" alt="Detalle de construcción y piedra estructural de la linterna central">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="container my-5 text-white bg-white p-4 rounded-3 shadow" id="arquitectura">
+      <ul class="nav nav-pills custom-pills" role="tablist">
+        <li class="nav-item">
+          <a class="nav-link active" data-bs-toggle="pill" href="#quienes-pills">
+            <i class="fa-solid fa-compass"></i> El Proyecto Central
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-bs-toggle="pill" href="#mision-pills">
+            <i class="fa-solid fa-sun"></i> Simbolismo Lumínico
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-bs-toggle="pill" href="#vision-pills">
+            <i class="fa-solid fa-cross"></i> La Gran Cruz
+          </a>
+        </li>
+      </ul>
+      <hr class="text-secondary opacity-25">
+
+      <div class="tab-content text-dark mb-4">
+        <div id="quienes-pills" class="container tab-pane active fade show px-0">
+          <div class="pt-2">
+            <h3 class="fw-bold">La Cúspide de la Basílica</h3>
+            <p class="text-secondary lh-lg">La torre central dedicada a Jesús representa el eje vertical sobre el cual giran las restantes 17 agujas planeadas por Antoni Gaudí. Es el punto focal de la identidad arquitectónica del templo y un hito de ingeniería del siglo XXI.</p>
+          </div>
+        </div>
+        <div id="mision-pills" class="container tab-pane fade px-0">
+          <div class="pt-2">
+            <h3 class="fw-bold">Espiritualidad y Reflexión Natural</h3>
+            <p class="text-secondary lh-lg">El interior de la torre está hueco, diseñado para que la luz natural se filtre de forma cenital desde la linterna superior. El reflejo emula la luz espiritual que impregna todo el bosque interior de columnas hiperboloides.</p>
+          </div>
+        </div>
+        <div id="vision-pills" class="container tab-pane fade px-0">
+          <div class="pt-2">
+            <h3 class="fw-bold">Un Mirador de Cuatro Brazos</h3>
+            <p class="text-secondary lh-lg">El remate de la estructura albergará un mirador acristalado público dentro de la monumental cruz tridimensional, ofreciendo una panorámica sin precedentes de 360 grados sobre toda Barcelona.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-sm-6 col-lg-4">
+          <div class="card info-card p-3 text-center shadow-sm">
+            <div class="card-title text-success fw-bold"><i class="fa-solid fa-gothic"></i> Torre de Jesús</div>
+            <div class="card-body p-1 text-secondary fs-6">172,5 metros de altura total. Coronación estimada para el año de finalización de obras centrales (2026).</div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card info-card p-3 text-center shadow-sm">
+            <div class="card-title text-info fw-bold"><i class="fa-solid fa-star"></i> Virgen María</div>
+            <div class="card-body p-1 text-secondary fs-6">138 metros de altura. Inaugurada con la colocación de la gran estrella luminosa de cristal templado en 2021.</div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card info-card p-3 text-center shadow-sm">
+            <div class="card-title text-danger fw-bold"><i class="fa-solid fa-book"></i> Evangelistas</div>
+            <div class="card-body p-1 text-secondary fs-6">135 metros de elevación. Cuatro estructuras terminadas con los tetramorfos tradicionales esculpidos.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container my-5 d-flex justify-content-center" id="seccion-entradas">
+      <div class="box-donacion shadow-lg w-100" style="max-width: 650px;">
+        <div class="box-header-donacion text-white text-center py-4 px-3">
+          <div class="d-flex justify-content-center gap-3 fs-3 mb-2">
+            <i class="fas fa-church"></i>
+            <i class="fas fa-ticket-alt"></i>
+            <i class="fas fa-heart"></i>
+          </div>
+          <h2 class="fw-bold h4 m-0">Entradas y Donativos Oficiales</h2>
+          <p class="small m-0 mt-1 opacity-75">Cada ticket contribuye directamente a la finalización de las obras de la torre</p>
+        </div>
+
+        <form id="donationForm" class="p-4" novalidate>
+          <div class="mb-3">
+            <div class="input-group shadow-sm rounded-3">
+              <span class="input-group-text bg-white text-secondary border-end-0"><i class="fas fa-user"></i></span>
+              <input type="text" id="nombre" class="form-control border-start-0 ps-1 py-2" placeholder="Nombre completo" required>
+            </div>
+          </div>
+
+          <div class="mb-4">
+            <div class="input-group shadow-sm rounded-3">
+              <span class="input-group-text bg-white text-secondary border-end-0"><i class="fas fa-envelope"></i></span>
+              <input type="email" id="email" class="form-control border-start-0 ps-1 py-2" placeholder="Correo electrónico de confirmación" required>
+            </div>
+          </div>
+
+          <div class="mb-4">
+            <h3 class="h5 fw-bold text-dark border-start border-danger border-4 ps-2 mb-3">
+              <i class="fas fa-hand-holding-heart text-danger me-1"></i> Tipo de Ticket / Aportación
+            </h3>
+            <div class="p-3 border rounded-3 bg-light shadow-sm">
+              <div class="row g-2 mb-3">
+                <div class="col">
+                  <input type="radio" class="btn-check" name="amount" id="amt10" value="26">
+                  <label class="btn btn-outline-custom w-100 fw-bold py-2" for="amt10">26 €</label>
+                </div>
+                <div class="col">
+                  <input type="radio" class="btn-check" name="amount" id="amt20" value="36">
+                  <label class="btn btn-outline-custom w-100 fw-bold py-2" for="amt20">36 €</label>
+                </div>
+                <div class="col">
+                  <input type="radio" class="btn-check" name="amount" id="amt50" value="60">
+                  <label class="btn btn-outline-custom w-100 fw-bold py-2" for="amt50">60 €</label>
+                </div>
+              </div>
+              <div class="p-2 small text-muted d-flex align-items-start gap-2 bg-white rounded border">
+                <i class="fas fa-info-circle mt-1 text-info"></i>
+                <span>Las tarifas varían según el acceso exclusivo seleccionado para los ascensores de la torre central.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-3">
+            <div class="col-6">
+              <button type="reset" class="btn btn-outline-secondary w-100 py-2 fw-bold"><i class="fas fa-broom me-1"></i> Reajustar</button>
+            </div>
+            <div class="col-6">
+              <button type="submit" class="btn btn-conversion w-100 py-2 fw-bold shadow-sm"><i class="fas fa-credit-card me-1"></i> Continuar pago</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row align-items-center justify-content-center text-center">
+        <div class="col-md-8">
+          <h3>JUNTA CONSTRUCTORA DE LA SAGRADA FAMÍLIA</h3>
+          <p class="small mb-2">
+            <i class="fas fa-map-marker-alt me-2"></i> Mallorca, 401 – 08013 Barcelona 
+            <span class="mx-2">|</span> <i class="fas fa-phone me-1"></i> +34 934 354 111
+          </p>
+          <p class="small mb-0">
+            <i class="fas fa-envelope me-2"></i> info@sagradafamilia.org
+          </p>
+        </div>
+      </div>
+
+      <div class="row footer-bottom text-center text-white-50">
+        <div class="col-md-12 d-md-flex justify-content-between align-items-center">
+          <p class="m-0">&copy; 2026 Junta Constructora de la Sagrada Família. Todos los derechos reservados.</p>
+          <div class="mt-2 mt-md-0">
+            <a href="#" class="text-white-50 me-3 small">Aviso Legal</a>
+            <a href="#" class="text-white-50 small">Uso Temático WCAG</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#inicio" class="scroll-to-top" id="scrollTopBtn" aria-label="Volver arriba">
+    <i class="fas fa-arrow-up"></i>
+  </a>
+
+ 
+
+</body>
+</html>
