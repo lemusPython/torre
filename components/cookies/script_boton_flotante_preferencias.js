@@ -1,6 +1,14 @@
 // Añadir un botón flotante para cambiar preferencias después de aceptar
 const floatingBtn = document.createElement('button');
-floatingBtn.innerHTML = '<img src="assets/images/favicon.png">';
+floatingBtn.innerHTML = `
+  <img src="https://media.istockphoto.com/id/497678890/es/foto/sagrada-familia-de-gaud%C3%AD-barcelona.jpg?b=1&s=612x612&w=0&k=20&c=eGMPWhq-K5MQSIKbQ9A7TEUMUnZ5YCO7JrWpzO9N5AA="
+       style="
+         width: 100%;
+         height: 100%;
+         border-radius: 50%;
+         object-fit: cover;
+       ">
+`;
 floatingBtn.style.cssText = `
     position: fixed;
     bottom: 20px;
